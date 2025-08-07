@@ -13,7 +13,7 @@ In the Admin page under **Video transcoding settings**, change the hardware acce
 
 ## NVENC (NVIDIA)
 
-> [!NOTE]
+> [!WARNING]
 > As I don't have the necessary hardware, I couldn't test the Nvidia instruction. Any confirmation would be appreciated.
 
 Uncomment **and add** the following lines in `immich-server.container`:
