@@ -6,4 +6,4 @@
 
 ## Feel free to contribute
 
-This wiki is writable to everyone. Please feel free to contribute additional guides relating to Podman and Immich based on the stock and minimal code in main.
+This wiki is writable to everyone. Please feel free to contribute additional guides relating to Podman and Immich based on the stock and minimal code in [main](https://github.com/linux-universe/immich-podman-quadlets/tree/main).
