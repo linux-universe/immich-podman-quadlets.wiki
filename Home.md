@@ -2,7 +2,7 @@
 
 ## Guides
 
-- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Using-a-podman-pod-instead-of-running-in-the-same-Network)
+- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-Immich-using-a-Pod%E2%80%90file)
 
 ## Feel free to contribute
 
