@@ -8,6 +8,12 @@
 ## ROCM (AMD)
 
 1. Add `-rocm` to the end of the Image= line in `immich-machine-learning.container`.
+
+   ```diff
+   - Image=ghcr.io/immich-app/immich-server:${IMMICH_VERSION}
+   + Image=ghcr.io/immich-app/immich-server:${IMMICH_VERSION}-rocm
+   ```
+
 2. Add the following lines in `immich-machine-learning.container` under `[Container]`.
 
    ```
@@ -21,6 +27,12 @@
 ## CUDA (NVIDIA)
 
 1. Add `-cuda` to the end of the Image= line in `immich-machine-learning.container`.
+
+   ```diff
+   - Image=ghcr.io/immich-app/immich-server:${IMMICH_VERSION}
+   + Image=ghcr.io/immich-app/immich-server:${IMMICH_VERSION}-cuda
+   ```
+
 2. Add the following lines in `immich-machine-learning.container` under `[Container]`.
 
    ```
