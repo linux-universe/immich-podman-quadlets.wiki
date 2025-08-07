@@ -1,4 +1,6 @@
 # Run Immich using a Pod-file
+>[!NOTE]
+>This guide is based on the quadlet files in [main](https://github.com/linux-universe/immich-podman-quadlets/tree/main).
 
 1. You can delete the immich.network file.
 2. Create a file named `immich.pod`
