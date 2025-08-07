@@ -2,7 +2,7 @@
 >[!NOTE]
 >This guide is based on the quadlet files in [main](https://github.com/linux-universe/immich-podman-quadlets/tree/main).
 
-> [!NOTE]
+> [!WARNING]
 > As I don't have the necessary hardware, I couldn't test the both the CUDA and ROCM instructions. Any confirmation would be appreciated.
 
 ## ROCM (AMD)
