@@ -1,4 +1,4 @@
-# Using a Pod-file
+# Run Immich using a Pod-file
 
 1. You can delete the immich.network file.
 2. Create a file named `immich.pod`
