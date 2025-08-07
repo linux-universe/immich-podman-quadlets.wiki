@@ -6,4 +6,4 @@
 
 ## Feel free to contribute
 
-This wiki is open to everyone. Please feel free to contribute additional guides relating to Podman and Immich.
+This wiki is writable to everyone. Please feel free to contribute additional guides relating to Podman and Immich based on the stock and minimal code in main.
