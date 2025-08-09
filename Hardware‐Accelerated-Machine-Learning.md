@@ -37,7 +37,8 @@
 
    ```
    AddDevice=/dev/dri
-   AddDevice=nvidia.com/gpu=0 # Make sure this matched your GPU ID
+   # Make sure this matched your GPU ID
+   AddDevice=nvidia.com/gpu=0
    Unmask=/dev/dri:/dev/dri
    ```
 
