@@ -19,7 +19,8 @@ In the Admin page under **Video transcoding settings**, change the hardware acce
 Uncomment **and add** the following lines in `immich-server.container`:
 ```
 AddDevice=/dev/dri
-AddDevice=nvidia.com/gpu=0 # Make sure this matches your GPU ID
+# Make sure this matches your GPU ID
+AddDevice=nvidia.com/gpu=0
 Unmask=/dev/dri:/dev/dri
 ```
 
