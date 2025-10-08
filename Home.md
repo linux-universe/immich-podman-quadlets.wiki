@@ -5,6 +5,7 @@
 - [Hardware Transcoding](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware-Transcoding)
 - [Hardware-Accelerated Machine Learning](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware%E2%80%90Accelerated-Machine-Learning)
 - [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-Immich-using-a-Pod%E2%80%90file)
+- [Run with Pocket ID](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-with-Pocket-ID)
 
 ## Feel free to contribute
 
