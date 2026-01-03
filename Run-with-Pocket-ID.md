@@ -17,7 +17,7 @@ Description=OIDC provider
 
 [Container]
 #AutoUpdate=registry
-Image=ghcr.io/pocket-id/pocket-id:v1
+Image=ghcr.io/pocket-id/pocket-id:v2
 PublishPort=1411:1411
 Volume=pocket-id-data:/app/data:z
 # See the documentation for more information: https://pocket-id.org/docs/configuration/environment-variables
