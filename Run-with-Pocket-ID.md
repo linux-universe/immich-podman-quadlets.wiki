@@ -21,6 +21,8 @@ Image=ghcr.io/pocket-id/pocket-id:v2
 PublishPort=1411:1411
 Volume=pocket-id-data:/app/data:z
 # See the documentation for more information: https://pocket-id.org/docs/configuration/environment-variables
+# Generate with: openssl rand -base64 32
+ENCRYPTION_KEY=
 Environment=APP_URL=https://your-pocket-id-domain.com
 Environment=TRUST_PROXY=true
 Environment=MAXMIND_LICENSE_KEY=
