@@ -9,7 +9,7 @@
 >[!WARNING]
 >Pocket ID requires a [secure context](https://developer.mozilla.org/en-US/docs/Web/Security/Secure_Contexts), meaning it must be served over HTTPS. This is necessary because Pocket ID uses the [WebAuthn API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API).
 
-Create a file named `pocketid.container` in the `/etc/containers/systemd` directory, or in the `~/.config/containers/systemd/immich` directory when running rootless, with the following content:
+Create a file named `pocketid.container` in the `/etc/containers/systemd` directory, or in the `~/.config/containers/systemd/` directory when running rootless, with the following content:
 
 ```quadlet
 [Unit]
