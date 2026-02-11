@@ -1,6 +1,8 @@
 # Expose Immich to the internet using a reverse proxy
 >[!NOTE]
 >This guide is based on the quadlet files in [main](https://github.com/linux-universe/immich-podman-quadlets/tree/main).
+>
+>We recommend using this in conjunction with an OIDC provider with Passkeys or 2FA. For example, we have a [guide for PocketID](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-with-Pocket-ID).
 
 ## Caddy
 1. Create a Caddyfile (literally just call it `Caddyfile`) and put it wherever you want
@@ -39,7 +41,7 @@ Inside of the directory at `${CADDY_STORAGE_LOCATION}` Caddy will create a `cadd
 4. Move the `caddy.container` file to wherever your other `.container` files are.
 Either to `/etc/containers/systemd/immich` or `~/.config/containers/systemd/immich` depending on whether you're running rootless podman.
 
-5. Change the port to be published in your `immich.pod` file or publish it in your `caddy.container` instead if using a `.network` file
+5. Change the port to be published in your `immich.pod` file or publish it in your `caddy.container`
 
    ```diff
    - PublishPort=2283:2283
