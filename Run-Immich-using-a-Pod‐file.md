@@ -2,7 +2,8 @@
 
 >[!WARNING]
 >Do **not** use this guide anymore - it will be removed in the future
->This is the default since https://github.com/linux-universe/immich-podman-quadlets/pull/7.
+>
+>Podfile is the default since https://github.com/linux-universe/immich-podman-quadlets/pull/7.
 
 >[!NOTE]
 >This guide is based on the quadlet files in [main](https://github.com/linux-universe/immich-podman-quadlets/tree/main).
