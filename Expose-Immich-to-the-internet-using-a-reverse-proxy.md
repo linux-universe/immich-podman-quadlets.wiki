@@ -23,7 +23,7 @@
 
    [Container]
    #AutoUpdate=registry
-   Network=immich.network
+   Pod=immich.pod
    Environment=XDG_DATA_HOME=/home/
    Environment=XDG_CONFIG_HOME=/home/
 
@@ -33,7 +33,7 @@
    Volume=${CADDY_STORAGE_LOCATION}:/home/:z
    Volume=${CADDYFILE_LOCATION}/Caddyfile:/etc/caddy/Caddyfile:ro
    ```
-3. Replace the `${}` variables according to your setup. Write `Pod=immich.pod` instead of `Network=immich.network` if using a `.pod` file.
+3. Replace the `${}` variables according to your setup.
 Inside of the directory at `${CADDY_STORAGE_LOCATION}` Caddy will create a `caddy` subdirectory and store its configuration there.
 
 4. Move the `caddy.container` file to wherever your other `.container` files are.
