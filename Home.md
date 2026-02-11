@@ -10,7 +10,7 @@
 ### Archive
 _These guides are outdated._
 
-- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-Immich-using-a-Pod%E2%80%90file)
+- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/deprecated:-Run-Immich-using-a-Pod%E2%80%90file)
 
 ## Feel free to contribute
 
