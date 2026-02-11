@@ -1,7 +1,7 @@
 # Run Immich using a Pod-file
 
 >[!WARNING]
->Do **not** use this guide anymore
+>Do **not** use this guide anymore - it will be removed in the future
 >This is the default since https://github.com/linux-universe/immich-podman-quadlets/pull/7.
 
 >[!NOTE]
