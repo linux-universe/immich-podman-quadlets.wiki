@@ -1,4 +1,4 @@
-## Guides
+# Guides
 
 - [Hardware Transcoding](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware-Transcoding)
 - [Hardware-Accelerated Machine Learning](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware%E2%80%90Accelerated-Machine-Learning)
