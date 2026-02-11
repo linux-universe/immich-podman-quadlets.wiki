@@ -4,9 +4,13 @@
 
 - [Hardware Transcoding](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware-Transcoding)
 - [Hardware-Accelerated Machine Learning](https://github.com/linux-universe/immich-podman-quadlets/wiki/Hardware%E2%80%90Accelerated-Machine-Learning)
-- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-Immich-using-a-Pod%E2%80%90file)
 - [Expose Immich to the internet using a reverse proxy](https://github.com/linux-universe/immich-podman-quadlets/wiki/Expose-Immich-to-the-internet-using-a-reverse-proxy)
 - [Run with Pocket ID](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-with-Pocket-ID)
+
+### Archive
+_These guides are outdated._
+
+- [Run Immich using a Pod-file](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-Immich-using-a-Pod%E2%80%90file)
 
 ## Feel free to contribute
 
