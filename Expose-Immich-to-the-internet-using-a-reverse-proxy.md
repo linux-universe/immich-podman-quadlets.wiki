@@ -7,7 +7,7 @@
 
    ```
    your.domain.name {
-       reverse_proxy immich-server:2283
+       reverse_proxy systemd-immich-server:2283
    }
    ```
 >[!NOTE]
