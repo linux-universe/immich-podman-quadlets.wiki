@@ -26,7 +26,7 @@ By default, all containers run in a single pod. This guide removes the pod and r
    ```diff
      [Unit]
      Description=Immich Server
-   + Requires=immich-redis.container immich-database.container
+     Requires=immich-redis.container immich-database.container
    + Wants=immich-machine-learning.container
 
      [Container]
