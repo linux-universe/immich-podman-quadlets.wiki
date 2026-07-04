@@ -7,6 +7,7 @@
 - [Expose Immich to the internet using a reverse proxy](https://github.com/linux-universe/immich-podman-quadlets/wiki/Expose-Immich-to-the-internet-using-a-reverse-proxy)
 - [Run with Pocket ID](https://github.com/linux-universe/immich-podman-quadlets/wiki/Run-with-Pocket-ID)
 - [Use a Podman Network for Container Communication](https://github.com/linux-universe/immich-podman-quadlets/wiki/Use-a-Podman-Network-for-Container-Communication)
+- [Use Podman Secret for Storing the Database Password](https://github.com/linux-universe/immich-podman-quadlets/wiki/Use-Podman-Secret-for-Storing-the-Database-Password)
 
 ## Feel free to contribute
 
